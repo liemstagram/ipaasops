@@ -16,10 +16,16 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ask Claude what broke in MuleSoft. Get the answer in seconds.">
+<meta name="twitter:description" content="An open-source, read-only MCP server for MuleSoft Anypoint Platform.">
+<meta name="twitter:image" content="https://ipaasops.com/og.png?v=6">
+<meta property="og:image:alt" content="iPaaS Ops. Ask Claude what broke in MuleSoft.">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
 <script>try{var t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t==="light"?"light":"dark";</script>
 <link rel="preload" href="/fonts/ibm-plex-sans-latin-868a235a.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=6">
+<link rel="stylesheet" href="/styles.css?v=7">
+<script defer data-website-id="dfid_7oVsO6H8ASW0O5ZziFlKi" data-domain="ipaasops.com" src="https://datafa.st/js/script.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,7 +38,11 @@
   "license": "https://opensource.org/licenses/MIT",
   "codeRepository": "https://github.com/liemstagram/ipaasops",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "author": { "@type": "Person", "name": "Liem Nguyen", "url": "https://www.linkedin.com/in/liemstagram" }
+  "isAccessibleForFree": true,
+  "keywords": "MuleSoft MCP server, Anypoint Platform, Claude, Model Context Protocol, MuleSoft monitoring",
+  "sameAs": ["https://github.com/liemstagram/ipaasops", "https://www.linkedin.com/company/ipaasops"],
+  "author": { "@type": "Person", "name": "Liem Nguyen", "jobTitle": "Senior MuleSoft and Workato Integration Architect", "url": "https://www.linkedin.com/in/liemstagram" },
+  "publisher": { "@type": "Organization", "name": "iPaaS Group", "url": "https://ipaasgroup.com/" }
 }
 </script>
 </head>
@@ -99,6 +109,7 @@
         <a href="https://ipaasstories.com" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1" data-copy><b>iPaaS Stories</b> <span>Integration case studies</span></a>
       </div>
     </div>
+    <span class="eco-stats" id="eco-stats" hidden></span>
   </div>
 </nav>
 
@@ -298,6 +309,21 @@
     try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
     paint();
   });
+})();
+(function () {
+  var st = document.getElementById("eco-stats");
+  function fmt(x) { return Number(x).toLocaleString("en-US"); }
+  function stats() {
+    fetch("/api/stats").then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d || (!d.online && !d.total)) { st.hidden = true; return; }
+      var h = '<i aria-hidden="true"></i>';
+      if (d.online > 0) h += "<b>" + fmt(d.online) + " online</b>";
+      if (d.online > 0 && d.total > 0) h += '<span aria-hidden="true">&middot;</span>';
+      if (d.total > 0) h += "<span>" + fmt(d.total) + " visitors</span>";
+      st.innerHTML = h; st.hidden = false;
+    }).catch(function () {});
+  }
+  if (st && window.fetch) { stats(); setInterval(function () { if (!document.hidden) stats(); }, 30000); }
 })();
 document.querySelectorAll("[data-copy]").forEach(function (btn) {
   if (btn.tagName !== "BUTTON") return;

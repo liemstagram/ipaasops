@@ -34,6 +34,12 @@ code,pre{font-family:var(--mono)}
 .ticker-track a{margin-right:2.25rem}
 .ticker:hover .ticker-track{animation-play-state:paused}
 .ticker:focus-within .ticker-track{animation:none}
+.eco-stats{flex:none;margin-left:auto;padding:6px 0 6px 14px;border-left:1px solid var(--bar-line);display:inline-flex;align-items:center;gap:8px;white-space:nowrap;color:var(--muted)}
+.eco-stats[hidden]{display:none}
+.eco-stats b{color:var(--ink);font-weight:600}
+.eco-stats i{width:8px;height:8px;background:#22C55E;animation:eco-pulse 2s cubic-bezier(.4,0,.6,1) infinite}
+@keyframes eco-pulse{50%{opacity:.35}}
+@media (max-width:720px){.eco-stats{padding-left:10px;gap:6px}.eco-stats b~span{display:none}}
 @keyframes ticker{to{transform:translateX(-50%)}}
 @media (max-width:720px){.ecobar .eco-parent{margin-right:10px;padding-right:10px}}
 

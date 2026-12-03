@@ -1,0 +1,52 @@
+# iPaaS Ops
+
+> iPaaS Ops is a free, open-source MCP server for MuleSoft. It lets Claude (and other MCP clients) answer what broke in Anypoint Platform and why. It is read-only, runs on your own machine and is MIT licensed.
+
+Website: https://ipaasops.com/
+Source code: https://github.com/liemstagram/ipaasops
+Part of iPaaS Group: https://ipaasgroup.com/
+
+## What it does
+
+You ask Claude a plain question such as "what broke in MuleSoft in the last 24 hours?". Claude checks every app in every environment, reads the logs, and names the likely cause and the fix.
+
+## Tools
+
+All tools are read-only. There are no deploy, restart or edit tools, on purpose.
+
+- list_failures(since): Apps that are down, plus ERROR logs since a time. Repeats are grouped with a count.
+- explain_failure(app, id): The likely cause in plain words, where it failed, the downstream system, fixes and the log lines around it.
+- health_check(): Every app in every environment with status, runtime version and workers.
+- audit(): Old or out-of-support runtimes, single-worker production apps, APIs with no policies or no auth policy.
+- search_assets(query): Searches Anypoint Exchange.
+
+## Install
+
+1. git clone https://github.com/liemstagram/ipaasops && cd ipaasops/mcp
+2. npm install && npm run build
+3. Add it to Claude Code with `claude mcp add`, passing ANYPOINT_CLIENT_ID and ANYPOINT_CLIENT_SECRET from a read-only Anypoint connected app.
+
+No Anypoint account? Set IPAASOPS_DEMO=1 to try it with sample data.
+
+## Security
+
+It uses a read-only Anypoint connected app (client credentials). It runs locally. Your credentials and logs stay on your machine.
+
+## Need it run for you?
+
+[iPaaS Team](https://ipaasteam.com/) gets your MuleSoft APIs agent-ready in 90 days for one flat monthly fee.
+
+## Who runs it
+
+Liem Nguyen, a Senior MuleSoft and Workato Integration Architect with 10+ years in integration. [Liem Nguyen on LinkedIn](https://www.linkedin.com/in/liemstagram/)
+
+## Related sites from iPaaS Group
+
+- [iPaaS Team](https://ipaasteam.com/): A full MuleSoft team for one flat monthly fee.
+- [iPaaS Errors](https://ipaaserrors.com/): A free reference of iPaaS error messages and fixes.
+- [iPaaS Rank](https://ipaasrank.com/): Free pay estimates for every iPaaS skill.
+- [iPaaS Jobs](https://ipaasjobs.com/): A job board for iPaaS roles.
+- [iPaaS Stories](https://ipaasstories.com/): Integration case studies across every iPaaS.
+- [iPaaS Hire](https://ipaashire.com/): Contract work for integration engineers.
+- [iPaaS Freelancer](https://ipaasfreelancer.com/): The course for integration engineers going independent.
+- [The iPaaS Brief](https://theipaasbrief.com/): A weekly newsletter for integration leaders.
