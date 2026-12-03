@@ -12,14 +12,14 @@
 <meta property="og:title" content="Ask Claude what broke in MuleSoft. Get the answer in seconds.">
 <meta property="og:description" content="An open-source, read-only MCP server for MuleSoft Anypoint Platform.">
 <meta property="og:url" content="https://ipaasops.com/">
-<meta property="og:image" content="https://ipaasops.com/og.png?v=5">
+<meta property="og:image" content="https://ipaasops.com/og.png?v=6">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg?v=5" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
 <script>try{var t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t==="light"?"light":"dark";</script>
 <link rel="preload" href="/fonts/ibm-plex-sans-latin-868a235a.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=5">
+<link rel="stylesheet" href="/styles.css?v=6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -123,7 +123,7 @@
       <div class="hero-copy">
         <p class="label">Open source MCP server for MuleSoft</p>
         <h1>Ask Claude what broke in MuleSoft. <em>Get the answer in seconds.</em></h1>
-        <p class="sub">iPaaS Ops gives Claude read-only access to your Anypoint Platform. It checks every app, reads the logs, names the likely cause and suggests the fix.</p>
+        <p class="sub">Claude reads your Anypoint logs and names the cause and the fix.</p>
         <div class="cta-row">
           <a class="btn" href="#install">Install in 3 lines <span aria-hidden="true">&darr;</span></a>
           <a class="btn ghost" href="https://github.com/liemstagram/ipaasops" target="_blank" rel="noopener">View on GitHub</a>
@@ -144,12 +144,12 @@
             <div class="call"><span class="ok">&check;</span><code>explain_failure("orders-api")</code><em>HTTP:TIMEOUT</em></div>
           </div>
           <div class="msg-claude">
-            <p><span class="pill">Production</span> <b>orders-api</b> timed out calling SAP <b>3 times</b> between 3:00 and 3:11 AM UTC, in <code>post-order-to-sap-flow</code>. It recovered by 3:40.</p>
-            <p><b>Likely cause.</b> SAP was slow or down. <b>Next step.</b> Check SAP at that time and add a retry with back-off.</p>
+            <p><span class="pill">Production</span> <b>orders-api</b> timed out calling SAP <b>3 times</b> around 3 AM UTC.</p>
+            <p><b>Fix.</b> Add a retry with back-off.</p>
             <ul class="also">
-              <li><b>customers-sapi</b> Salesforce rejected its login (401), 3 times</li>
-              <li><b>inventory-sync</b> is down, out of memory</li>
-              <li><b>legacy-sftp-sync</b> failed to deploy, <code>sftp.password</code> is not set</li>
+              <li><b>customers-sapi</b> Salesforce login rejected (401)</li>
+              <li><b>inventory-sync</b> out of memory</li>
+              <li><b>legacy-sftp-sync</b> <code>sftp.password</code> not set</li>
             </ul>
           </div>
         </div>
@@ -173,57 +173,44 @@
           <div class="ln"><span class="p">3</span><code>claude mcp add --env ANYPOINT_CLIENT_ID=<span class="v">your-id</span> --env ANYPOINT_CLIENT_SECRET=<span class="v">your-secret</span> ipaasops -- node "$PWD/dist/index.js"</code></div>
         </div>
       </div>
-      <p class="fine">Works with Claude Code, Claude Desktop and any MCP client. No Anypoint account handy? Use <code>--env IPAASOPS_DEMO=1</code> to try it on sample data.</p>
-    </section>
-
-    <section class="block" id="how" aria-labelledby="how-h">
-      <div class="block-head">
-        <p class="label">How it works</p>
-        <h2 id="how-h">One question. Claude does the digging.</h2>
-      </div>
-      <ol class="steps">
-        <li><span class="num">01</span><h3>You ask</h3><p>Plain words, like you would ask a teammate. No dashboards to click through.</p></li>
-        <li><span class="num">02</span><h3>Claude checks</h3><p>It calls <code>list_failures</code> to see what broke, then <code>explain_failure</code> to see why.</p></li>
-        <li><span class="num">03</span><h3>You get the answer</h3><p>The app, the cause, where it failed and what to do next.</p></li>
-      </ol>
+      <p class="fine">No Anypoint account? Add <code>--env IPAASOPS_DEMO=1</code> for sample data.</p>
     </section>
 
     <section class="block" id="tools" aria-labelledby="tools-h">
       <div class="block-head">
         <p class="label">Tools</p>
         <h2 id="tools-h">Four questions every on-call asks</h2>
-        <p class="lead2">Every tool is read-only. There is no deploy, restart or edit tool, on purpose.</p>
+        <p class="lead2">Every tool is read-only.</p>
       </div>
       <div class="cards">
         <article class="card">
           <p class="label">What broke?</p>
           <h3><code>list_failures<span>(since)</span></code></h3>
-          <p>Apps that are down plus ERROR logs since a time. Repeats are grouped with a count.</p>
+          <p>Down apps and grouped errors.</p>
           <pre><code>orders-api  HTTP:TIMEOUT  ×3</code></pre>
         </article>
         <article class="card">
           <p class="label">Why?</p>
           <h3><code>explain_failure<span>(app, id)</span></code></h3>
-          <p>The likely cause in plain words, where it failed, the downstream system and the fix.</p>
+          <p>The cause, the place and the fix.</p>
           <pre><code>cause  Downstream timeout</code></pre>
         </article>
         <article class="card">
           <p class="label">Is everything up?</p>
           <h3><code>health_check<span>()</span></code></h3>
-          <p>Every app in every environment with status, runtime version and workers.</p>
+          <p>Status of every app.</p>
           <pre><code>6 apps  4 running  2 failed</code></pre>
         </article>
         <article class="card">
           <p class="label">What is risky?</p>
           <h3><code>audit<span>()</span></code></h3>
-          <p>Old runtimes, single-worker production apps and APIs with no policies.</p>
+          <p>Old runtimes and unprotected APIs.</p>
           <pre><code>high 4  medium 3  low 0</code></pre>
         </article>
       </div>
-      <p class="fine">Also included, <code>search_assets(query)</code> to search Anypoint Exchange.</p>
       <dl class="terms">
-        <div><dt>GET requests only</dt><dd>A test fails the build if that ever changes.</dd></div>
-        <div><dt>Secrets stay in env</dt><dd>Never written to disk, never logged.</dd></div>
+        <div><dt>GET requests only</dt><dd>Enforced by a test.</dd></div>
+        <div><dt>Secrets stay in env</dt><dd>Never logged.</dd></div>
         <div><dt>Runs on your machine</dt><dd>Nothing is sent to us.</dd></div>
       </dl>
     </section>
@@ -231,8 +218,8 @@
     <section class="block" id="benchmark" aria-labelledby="bench-h">
       <div class="block-head">
         <p class="label">Benchmark</p>
-        <h2 id="bench-h">Three ways to ask Claude, measured the same way</h2>
-        <p class="lead2">10 real on-call questions, 5 runs each, on Claude Fable 5.2. We log success, time and cost for every run.</p>
+        <h2 id="bench-h">Three ways to ask Claude</h2>
+        <p class="lead2">10 questions, 5 runs each, on Claude Fable 5.2.</p>
       </div>
       <div class="table-wrap">
         <table>
@@ -246,7 +233,7 @@
           </tbody>
         </table>
       </div>
-      <p class="fine">Results are not in yet. We will publish every number, good or bad. The harness is in the repo, so you can <a class="textlink" href="https://github.com/liemstagram/ipaasops/tree/main/benchmark" target="_blank" rel="noopener">run it on your own org</a>.</p>
+      <p class="fine">Results coming soon. <a class="textlink" href="https://github.com/liemstagram/ipaasops/tree/main/benchmark" target="_blank" rel="noopener">Run it yourself</a>.</p>
     </section>
 
     <section class="block" id="roadmap" aria-labelledby="road-h">
@@ -255,11 +242,10 @@
         <h2 id="road-h">MuleSoft now. Workato and Boomi next.</h2>
       </div>
       <ol class="steps road">
-        <li class="now"><span class="num"><i aria-hidden="true"></i>Now</span><h3>MuleSoft</h3><p>CloudHub, CloudHub 2.0, Runtime Fabric, API Manager and Exchange.</p></li>
-        <li><span class="num">Next</span><h3>Workato</h3><p>Failed jobs and recipe errors, same five tools.</p></li>
-        <li><span class="num">Next</span><h3>Boomi</h3><p>Failed executions and process errors, same five tools.</p></li>
+        <li class="now"><span class="num"><i aria-hidden="true"></i>Now</span><h3>MuleSoft</h3><p>CloudHub, Runtime Fabric, API Manager.</p></li>
+        <li><span class="num">Next</span><h3>Workato</h3><p>Failed jobs and recipe errors.</p></li>
+        <li><span class="num">Next</span><h3>Boomi</h3><p>Failed executions.</p></li>
       </ol>
-      <p class="fine">Every platform plugs in behind one shared schema, so Claude asks the same questions everywhere.</p>
     </section>
 
     <section class="block" aria-labelledby="cta-h">
@@ -267,7 +253,7 @@
         <div class="team-copy">
           <p class="label">iPaaS Team</p>
           <h2 id="cta-h">Need it run for you? <a href="https://ipaasteam.com">&rarr; ipaasteam.com</a></h2>
-          <p>iPaaS Ops tells you what broke. iPaaS Team fixes it. 7 AI agents and one certified MuleSoft architect, for one flat fee.</p>
+          <p>iPaaS Ops tells you what broke. iPaaS Team fixes it.</p>
         </div>
         <a class="btn" href="https://ipaasteam.com">Go to ipaasteam.com <span aria-hidden="true">&rarr;</span></a>
       </div>
