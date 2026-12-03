@@ -1,0 +1,47 @@
+{
+  "id": "5b6c7d8e-1111-4a2b-9c3d-aaaaaaaa0001",
+  "name": "payments-papi",
+  "creationDate": 1780315200000,
+  "lastModifiedDate": 1795615200000,
+  "desiredVersion": "v-0001",
+  "replicas": [
+    {
+      "id": "payments-papi-0",
+      "state": "STARTED",
+      "deploymentLocation": "cloudhub-us-east-2",
+      "currentDeploymentVersion": "v-0001"
+    },
+    {
+      "id": "payments-papi-1",
+      "state": "STARTED",
+      "deploymentLocation": "cloudhub-us-east-2",
+      "currentDeploymentVersion": "v-0001"
+    }
+  ],
+  "status": "APPLIED",
+  "application": {
+    "status": "RUNNING",
+    "desiredState": "STARTED",
+    "ref": {
+      "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "artifactId": "payments-papi",
+      "version": "1.4.0",
+      "packaging": "jar"
+    },
+    "vCores": 0.1
+  },
+  "target": {
+    "provider": "MC",
+    "targetId": "cloudhub-us-east-2",
+    "deploymentSettings": {
+      "runtimeVersion": "4.9.0:5e-java17",
+      "instanceType": "mule.small",
+      "http": {
+        "inbound": {
+          "publicUrl": "https://payments-papi.us-e2.cloudhub.io"
+        }
+      }
+    },
+    "replicas": 2
+  }
+}

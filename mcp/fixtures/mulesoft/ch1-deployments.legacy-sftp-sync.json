@@ -1,0 +1,18 @@
+{
+  "data": [
+    {
+      "deploymentId": "dep-legacy-sftp-sync-0042",
+      "createTime": 1795186800000,
+      "startTime": 1795186805000,
+      "instances": [
+        {
+          "instanceId": "i-legacy-sftp-sync-0",
+          "publicIPAddress": "203.0.113.10",
+          "status": "STARTED",
+          "region": "us-east-2"
+        }
+      ]
+    }
+  ],
+  "total": 1
+}

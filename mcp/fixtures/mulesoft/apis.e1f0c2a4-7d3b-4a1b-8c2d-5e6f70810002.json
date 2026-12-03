@@ -1,0 +1,29 @@
+{
+  "total": 1,
+  "assets": [
+    {
+      "audit": {},
+      "masterOrganizationId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "organizationId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "id": 1001,
+      "name": "groupId:7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c:assetId:orders-api",
+      "exchangeAssetName": "orders-api",
+      "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "assetId": "orders-api",
+      "apis": [
+        {
+          "id": 18002001,
+          "instanceLabel": "orders-api-sbx",
+          "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+          "assetId": "orders-api",
+          "assetVersion": "1.0.0",
+          "productVersion": "v1",
+          "technology": "mule4",
+          "status": "active",
+          "deprecated": false,
+          "activeContractsCount": 2
+        }
+      ]
+    }
+  ]
+}

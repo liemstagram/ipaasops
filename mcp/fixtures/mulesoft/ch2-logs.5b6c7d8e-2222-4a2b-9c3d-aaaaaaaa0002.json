@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": 1796283600000,
+    "logLevel": "INFO",
+    "message": "Loading full inventory snapshot from warehouse (2,400,118 rows)",
+    "context": {
+      "logger": "org.mule.runtime.core.internal.processor.LoggerMessageProcessor",
+      "thread": "[MuleRuntime].uber.02"
+    }
+  },
+  {
+    "timestamp": 1796283850000,
+    "logLevel": "WARN",
+    "message": "GC pause 4120 ms",
+    "context": {
+      "logger": "org.mule.runtime.module.deployment",
+      "thread": "[MuleRuntime].uber.02"
+    }
+  },
+  {
+    "timestamp": 1796283902000,
+    "logLevel": "ERROR",
+    "message": "java.lang.OutOfMemoryError: Java heap space\n\tat java.util.Arrays.copyOf(Arrays.java:3537)\n\tat org.mule.weave.v2.model.values.ArrayValue",
+    "context": {
+      "logger": "org.mule.runtime.core.internal.exception",
+      "thread": "[MuleRuntime].uber.02"
+    }
+  },
+  {
+    "timestamp": 1796283960000,
+    "logLevel": "ERROR",
+    "message": "Replica inventory-sync-0 restarted: container OOMKilled (exceeded memory limit)",
+    "context": {
+      "logger": "com.mulesoft.runtime.fabric",
+      "thread": "[MuleRuntime].uber.02"
+    }
+  }
+]

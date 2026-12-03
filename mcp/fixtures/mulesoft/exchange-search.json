@@ -1,0 +1,50 @@
+[
+  {
+    "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+    "assetId": "orders-api",
+    "version": "1.4.0",
+    "name": "Orders API",
+    "type": "rest-api",
+    "description": "Experience API for storefront orders"
+  },
+  {
+    "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+    "assetId": "customers-sapi",
+    "version": "2.1.0",
+    "name": "Customers System API",
+    "type": "rest-api",
+    "description": "Salesforce customer records"
+  },
+  {
+    "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+    "assetId": "payments-papi",
+    "version": "1.0.3",
+    "name": "Payments Process API",
+    "type": "rest-api",
+    "description": "Settles payment batches"
+  },
+  {
+    "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+    "assetId": "common-error-handler",
+    "version": "1.2.0",
+    "name": "Common Error Handler",
+    "type": "extension",
+    "description": "Shared error handling for all APIs"
+  },
+  {
+    "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+    "assetId": "order-schema",
+    "version": "1.0.0",
+    "name": "Order Schema",
+    "type": "raml-fragment",
+    "description": "Order data type for orders APIs"
+  },
+  {
+    "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+    "assetId": "sap-orders-template",
+    "version": "0.9.0",
+    "name": "SAP Orders Template",
+    "type": "template",
+    "description": "Template for posting orders to SAP"
+  }
+]

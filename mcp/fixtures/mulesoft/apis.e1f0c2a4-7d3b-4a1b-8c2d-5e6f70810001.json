@@ -1,0 +1,77 @@
+{
+  "total": 3,
+  "assets": [
+    {
+      "audit": {},
+      "masterOrganizationId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "organizationId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "id": 1001,
+      "name": "groupId:7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c:assetId:orders-api",
+      "exchangeAssetName": "orders-api",
+      "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "assetId": "orders-api",
+      "apis": [
+        {
+          "id": 18001001,
+          "instanceLabel": null,
+          "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+          "assetId": "orders-api",
+          "assetVersion": "1.0.0",
+          "productVersion": "v1",
+          "technology": "mule4",
+          "status": "active",
+          "deprecated": false,
+          "activeContractsCount": 2
+        }
+      ]
+    },
+    {
+      "audit": {},
+      "masterOrganizationId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "organizationId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "id": 1002,
+      "name": "groupId:7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c:assetId:customers-sapi",
+      "exchangeAssetName": "customers-sapi",
+      "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "assetId": "customers-sapi",
+      "apis": [
+        {
+          "id": 18001002,
+          "instanceLabel": null,
+          "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+          "assetId": "customers-sapi",
+          "assetVersion": "1.0.0",
+          "productVersion": "v1",
+          "technology": "mule4",
+          "status": "active",
+          "deprecated": false,
+          "activeContractsCount": 2
+        }
+      ]
+    },
+    {
+      "audit": {},
+      "masterOrganizationId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "organizationId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "id": 1003,
+      "name": "groupId:7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c:assetId:payments-papi",
+      "exchangeAssetName": "payments-papi",
+      "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+      "assetId": "payments-papi",
+      "apis": [
+        {
+          "id": 18001003,
+          "instanceLabel": null,
+          "groupId": "7f3c1e2a-5b4d-4c6e-9a8b-1d2e3f4a5b6c",
+          "assetId": "payments-papi",
+          "assetVersion": "1.0.0",
+          "productVersion": "v1",
+          "technology": "mule4",
+          "status": "active",
+          "deprecated": false,
+          "activeContractsCount": 2
+        }
+      ]
+    }
+  ]
+}

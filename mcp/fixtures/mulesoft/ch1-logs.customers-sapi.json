@@ -1,0 +1,67 @@
+[
+  {
+    "deploymentId": "dep-customers-sapi-0042",
+    "instanceId": "i-customers-sapi-0",
+    "recordId": "customers-sapi-00001",
+    "line": 1,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.processor.LoggerMessageProcessor",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796288690000,
+      "message": "GET /customers/C-1042",
+      "priority": "INFO"
+    }
+  },
+  {
+    "deploymentId": "dep-customers-sapi-0042",
+    "instanceId": "i-customers-sapi-0",
+    "recordId": "customers-sapi-00002",
+    "line": 2,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.exception.OnErrorPropagateHandler",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796288691000,
+      "message": "\n********************************************************************************\nMessage               : HTTP GET on resource 'https://acme.my.salesforce.com/services/data/v61.0/query' failed: unauthorized (401). INVALID_SESSION_ID: Session expired or invalid\nElement               : get-customer-flow/processors/1 @ customers-sapi:salesforce.xml:31 (Query Salesforce)\nElement DSL           : <http:request method=\"POST\" config-ref=\"HTTP_Request_config\"/>\nError type            : HTTP:UNAUTHORIZED\nFlowStack             : at get-customer-flow\n  (set debug level logging or '-Dmule.verbose.exceptions=true' for everything)\n********************************************************************************\n",
+      "priority": "ERROR"
+    }
+  },
+  {
+    "deploymentId": "dep-customers-sapi-0042",
+    "instanceId": "i-customers-sapi-0",
+    "recordId": "customers-sapi-00003",
+    "line": 3,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.exception.OnErrorPropagateHandler",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796289012000,
+      "message": "\n********************************************************************************\nMessage               : HTTP GET on resource 'https://acme.my.salesforce.com/services/data/v61.0/query' failed: unauthorized (401). INVALID_SESSION_ID: Session expired or invalid\nElement               : get-customer-flow/processors/1 @ customers-sapi:salesforce.xml:31 (Query Salesforce)\nElement DSL           : <http:request method=\"POST\" config-ref=\"HTTP_Request_config\"/>\nError type            : HTTP:UNAUTHORIZED\nFlowStack             : at get-customer-flow\n  (set debug level logging or '-Dmule.verbose.exceptions=true' for everything)\n********************************************************************************\n",
+      "priority": "ERROR"
+    }
+  },
+  {
+    "deploymentId": "dep-customers-sapi-0042",
+    "instanceId": "i-customers-sapi-0",
+    "recordId": "customers-sapi-00004",
+    "line": 4,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.exception.OnErrorPropagateHandler",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796290300000,
+      "message": "\n********************************************************************************\nMessage               : HTTP GET on resource 'https://acme.my.salesforce.com/services/data/v61.0/query' failed: unauthorized (401). INVALID_SESSION_ID: Session expired or invalid\nElement               : get-customer-flow/processors/1 @ customers-sapi:salesforce.xml:31 (Query Salesforce)\nElement DSL           : <http:request method=\"POST\" config-ref=\"HTTP_Request_config\"/>\nError type            : HTTP:UNAUTHORIZED\nFlowStack             : at get-customer-flow\n  (set debug level logging or '-Dmule.verbose.exceptions=true' for everything)\n********************************************************************************\n",
+      "priority": "ERROR"
+    }
+  },
+  {
+    "deploymentId": "dep-customers-sapi-0042",
+    "instanceId": "i-customers-sapi-0",
+    "recordId": "customers-sapi-00005",
+    "line": 5,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.processor.LoggerMessageProcessor",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796290301000,
+      "message": "Returned 500 to caller",
+      "priority": "INFO"
+    }
+  }
+]

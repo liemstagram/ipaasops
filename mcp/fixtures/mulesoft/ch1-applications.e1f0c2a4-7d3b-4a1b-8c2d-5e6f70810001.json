@@ -1,0 +1,65 @@
+[
+  {
+    "domain": "orders-api",
+    "fullDomain": "orders-api.us-e2.cloudhub.io",
+    "status": "STARTED",
+    "region": "us-east-2",
+    "lastUpdateTime": 1795186800000,
+    "muleVersion": {
+      "version": "4.6.9"
+    },
+    "workers": {
+      "amount": 2,
+      "type": {
+        "name": "Micro",
+        "weight": 0.1,
+        "cpu": "0.1 vCores",
+        "memory": "500 MB memory"
+      }
+    },
+    "persistentQueues": false,
+    "monitoringAutoRestart": true
+  },
+  {
+    "domain": "customers-sapi",
+    "fullDomain": "customers-sapi.us-e2.cloudhub.io",
+    "status": "STARTED",
+    "region": "us-east-2",
+    "lastUpdateTime": 1790965800000,
+    "muleVersion": {
+      "version": "4.4.0"
+    },
+    "workers": {
+      "amount": 1,
+      "type": {
+        "name": "Small",
+        "weight": 0.2,
+        "cpu": "0.1 vCores",
+        "memory": "500 MB memory"
+      }
+    },
+    "persistentQueues": false,
+    "monitoringAutoRestart": true
+  },
+  {
+    "domain": "legacy-sftp-sync",
+    "fullDomain": "legacy-sftp-sync.us-e2.cloudhub.io",
+    "status": "DEPLOY_FAILED",
+    "region": "us-east-2",
+    "lastUpdateTime": 1796251260000,
+    "muleVersion": {
+      "version": "3.9.5"
+    },
+    "workers": {
+      "amount": 1,
+      "type": {
+        "name": "Micro",
+        "weight": 0.1,
+        "cpu": "0.1 vCores",
+        "memory": "500 MB memory"
+      }
+    },
+    "persistentQueues": false,
+    "monitoringAutoRestart": true
+  }
+]

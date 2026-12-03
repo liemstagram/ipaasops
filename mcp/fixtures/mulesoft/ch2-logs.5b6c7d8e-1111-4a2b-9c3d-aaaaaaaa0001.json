@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": 1796284800000,
+    "logLevel": "INFO",
+    "message": "Payment batch 2291 settled (412 items)",
+    "context": {
+      "logger": "org.mule.runtime.core.internal.processor.LoggerMessageProcessor",
+      "thread": "[MuleRuntime].uber.02"
+    }
+  },
+  {
+    "timestamp": 1796295600000,
+    "logLevel": "INFO",
+    "message": "Payment batch 2292 settled (398 items)",
+    "context": {
+      "logger": "org.mule.runtime.core.internal.processor.LoggerMessageProcessor",
+      "thread": "[MuleRuntime].uber.02"
+    }
+  }
+]
