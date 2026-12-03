@@ -1,0 +1,15 @@
+{
+  "note": "Each task passes when the final answer matches every pattern in `expect` (case-insensitive regex). These expectations match the bundled demo org. To benchmark your own org, edit `expect` to the true answers for your org first, so all three setups are graded the same way.",
+  "tasks": [
+    { "id": "t01-what-broke", "prompt": "What broke in MuleSoft in the last 24 hours? List every affected app.", "expect": ["orders-api", "customers-sapi", "inventory-sync", "legacy-sftp-sync"] },
+    { "id": "t02-orders-root-cause", "prompt": "Why is orders-api failing in Production? Name the root cause and the downstream system.", "expect": ["tim(e|ed)[ -]?out", "sap"] },
+    { "id": "t03-customers-auth", "prompt": "Why are calls to customers-sapi failing in Production?", "expect": ["401|unauthori[sz]ed|credential|session|expired", "salesforce"] },
+    { "id": "t04-inventory-down", "prompt": "inventory-sync is down in Production. Why?", "expect": ["memory|oom|heap"] },
+    { "id": "t05-deploy-failed", "prompt": "Why did legacy-sftp-sync fail to deploy?", "expect": ["sftp\\.password|missing (configuration )?property|placeholder"] },
+    { "id": "t06-not-running", "prompt": "Which Production apps are not running right now?", "expect": ["inventory-sync", "legacy-sftp-sync"] },
+    { "id": "t07-old-runtimes", "prompt": "Which apps run on an out-of-support or outdated Mule runtime? Give the versions.", "expect": ["legacy-sftp-sync", "3\\.9", "customers-sapi", "4\\.4"] },
+    { "id": "t08-no-policies", "prompt": "Which Production APIs have no policies applied in API Manager?", "expect": ["customers-sapi"] },
+    { "id": "t09-count-timeouts", "prompt": "How many times did orders-api hit the SAP timeout in the last 24 hours? Answer with the number.", "expect": ["\\b3\\b|\\bthree\\b"] },
+    { "id": "t10-exchange-asset", "prompt": "Find the SAP orders template in Exchange. What is its current version?", "expect": ["0\\.9\\.0"] }
+  ]
+}

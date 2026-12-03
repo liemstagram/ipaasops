@@ -1,0 +1,35 @@
+{
+  "total": 2,
+  "items": [
+    {
+      "id": "5b6c7d8e-1111-4a2b-9c3d-aaaaaaaa0001",
+      "name": "payments-papi",
+      "creationDate": 1788264000000,
+      "lastModifiedDate": 1795615200000,
+      "target": {
+        "provider": "MC",
+        "targetId": "cloudhub-us-east-2"
+      },
+      "status": "APPLIED",
+      "application": {
+        "status": "RUNNING"
+      },
+      "currentRuntimeVersion": "4.9.0:5e-java17"
+    },
+    {
+      "id": "5b6c7d8e-2222-4a2b-9c3d-aaaaaaaa0002",
+      "name": "inventory-sync",
+      "creationDate": 1780315200000,
+      "lastModifiedDate": 1796283960000,
+      "target": {
+        "provider": "MC",
+        "targetId": "cloudhub-us-east-2"
+      },
+      "status": "FAILED",
+      "application": {
+        "status": "NOT_RUNNING"
+      },
+      "currentRuntimeVersion": "4.8.0:2e-java17"
+    }
+  ]
+}

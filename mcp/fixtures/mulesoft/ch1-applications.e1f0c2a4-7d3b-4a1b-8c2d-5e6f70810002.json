@@ -1,0 +1,23 @@
+[
+  {
+    "domain": "orders-api-sbx",
+    "fullDomain": "orders-api-sbx.us-e2.cloudhub.io",
+    "status": "STARTED",
+    "region": "us-east-2",
+    "lastUpdateTime": 1796140800000,
+    "muleVersion": {
+      "version": "4.6.9"
+    },
+    "workers": {
+      "amount": 1,
+      "type": {
+        "name": "Micro",
+        "weight": 0.1,
+        "cpu": "0.1 vCores",
+        "memory": "500 MB memory"
+      }
+    },
+    "persistentQueues": false,
+    "monitoringAutoRestart": true
+  }
+]

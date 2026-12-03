@@ -1,0 +1,41 @@
+[
+  {
+    "deploymentId": "dep-legacy-sftp-sync-0042",
+    "instanceId": "i-legacy-sftp-sync-0",
+    "recordId": "legacy-sftp-sync-00001",
+    "line": 1,
+    "event": {
+      "loggerName": "com.mulesoft.ch.deployment",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796251210000,
+      "message": "Deploying application legacy-sftp-sync, version 1.8.2",
+      "priority": "INFO"
+    }
+  },
+  {
+    "deploymentId": "dep-legacy-sftp-sync-0042",
+    "instanceId": "i-legacy-sftp-sync-0",
+    "recordId": "legacy-sftp-sync-00002",
+    "line": 2,
+    "event": {
+      "loggerName": "org.mule.module.launcher.application.DefaultMuleApplication",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796251255000,
+      "message": "Couldn't resolve placeholder 'sftp.password' in string value \"${sftp.password}\"\norg.mule.api.config.ConfigurationException: Could not resolve placeholder",
+      "priority": "ERROR"
+    }
+  },
+  {
+    "deploymentId": "dep-legacy-sftp-sync-0042",
+    "instanceId": "i-legacy-sftp-sync-0",
+    "recordId": "legacy-sftp-sync-00003",
+    "line": 3,
+    "event": {
+      "loggerName": "com.mulesoft.ch.deployment",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796251260000,
+      "message": "Application legacy-sftp-sync failed to start. Deployment failed.",
+      "priority": "ERROR"
+    }
+  }
+]

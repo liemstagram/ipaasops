@@ -1,0 +1,28 @@
+[
+  {
+    "deploymentId": "dep-orders-api-sbx-0042",
+    "instanceId": "i-orders-api-sbx-0",
+    "recordId": "orders-api-sbx-00001",
+    "line": 1,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.processor.LoggerMessageProcessor",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796293799000,
+      "message": "Test order T-17 received",
+      "priority": "INFO"
+    }
+  },
+  {
+    "deploymentId": "dep-orders-api-sbx-0042",
+    "instanceId": "i-orders-api-sbx-0",
+    "recordId": "orders-api-sbx-00002",
+    "line": 2,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.exception.OnErrorPropagateHandler",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796293800000,
+      "message": "\n********************************************************************************\nMessage               : \"Cannot coerce Null (null) to String\n\n4| shipTo: payload.shipping.address.line1 as String,\n                                         ^^^^^^^^^^\" evaluating expression: \"%dw 2.0 ...\".\nElement               : map-order-to-sap/processors/0 @ orders-api:mappings.xml:12 (Transform Message)\nElement DSL           : <http:request method=\"POST\" config-ref=\"HTTP_Request_config\"/>\nError type            : MULE:EXPRESSION\nFlowStack             : at map-order-to-sap\n  (set debug level logging or '-Dmule.verbose.exceptions=true' for everything)\n********************************************************************************\n",
+      "priority": "ERROR"
+    }
+  }
+]

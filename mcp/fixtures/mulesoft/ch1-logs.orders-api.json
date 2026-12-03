@@ -1,0 +1,119 @@
+[
+  {
+    "deploymentId": "dep-orders-api-0042",
+    "instanceId": "i-orders-api-0",
+    "recordId": "orders-api-00001",
+    "line": 1,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.processor.LoggerMessageProcessor",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796266798000,
+      "message": "Order 88412 received from storefront",
+      "priority": "INFO"
+    }
+  },
+  {
+    "deploymentId": "dep-orders-api-0042",
+    "instanceId": "i-orders-api-0",
+    "recordId": "orders-api-00002",
+    "line": 2,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.processor.LoggerMessageProcessor",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796266802000,
+      "message": "Calling SAP to create sales order 88412",
+      "priority": "INFO"
+    }
+  },
+  {
+    "deploymentId": "dep-orders-api-0042",
+    "instanceId": "i-orders-api-0",
+    "recordId": "orders-api-00003",
+    "line": 3,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.exception.OnErrorPropagateHandler",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796266832000,
+      "message": "\n********************************************************************************\nMessage               : HTTP POST on resource 'https://sap-gw.acme.example:8443/sap/orders' failed: Timeout exceeded.\nElement               : post-order-to-sap-flow/processors/3 @ orders-api:sap.xml:58 (Request to SAP)\nElement DSL           : <http:request method=\"POST\" config-ref=\"HTTP_Request_config\"/>\nError type            : HTTP:TIMEOUT\nFlowStack             : at post-order-to-sap-flow\n  (set debug level logging or '-Dmule.verbose.exceptions=true' for everything)\n********************************************************************************\n",
+      "priority": "ERROR"
+    }
+  },
+  {
+    "deploymentId": "dep-orders-api-0042",
+    "instanceId": "i-orders-api-0",
+    "recordId": "orders-api-00004",
+    "line": 4,
+    "event": {
+      "loggerName": "org.mule.extension.http",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796267101000,
+      "message": "Retrying SAP call for order 88413 (attempt 2 of 3)",
+      "priority": "WARN"
+    }
+  },
+  {
+    "deploymentId": "dep-orders-api-0042",
+    "instanceId": "i-orders-api-0",
+    "recordId": "orders-api-00005",
+    "line": 5,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.exception.OnErrorPropagateHandler",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796267131000,
+      "message": "\n********************************************************************************\nMessage               : HTTP POST on resource 'https://sap-gw.acme.example:8443/sap/orders' failed: Timeout exceeded.\nElement               : post-order-to-sap-flow/processors/3 @ orders-api:sap.xml:58 (Request to SAP)\nElement DSL           : <http:request method=\"POST\" config-ref=\"HTTP_Request_config\"/>\nError type            : HTTP:TIMEOUT\nFlowStack             : at post-order-to-sap-flow\n  (set debug level logging or '-Dmule.verbose.exceptions=true' for everything)\n********************************************************************************\n",
+      "priority": "ERROR"
+    }
+  },
+  {
+    "deploymentId": "dep-orders-api-0042",
+    "instanceId": "i-orders-api-0",
+    "recordId": "orders-api-00006",
+    "line": 6,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.processor.LoggerMessageProcessor",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796267460000,
+      "message": "Calling SAP to create sales order 88414",
+      "priority": "INFO"
+    }
+  },
+  {
+    "deploymentId": "dep-orders-api-0042",
+    "instanceId": "i-orders-api-0",
+    "recordId": "orders-api-00007",
+    "line": 7,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.exception.OnErrorPropagateHandler",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796267490000,
+      "message": "\n********************************************************************************\nMessage               : HTTP POST on resource 'https://sap-gw.acme.example:8443/sap/orders' failed: Timeout exceeded.\nElement               : post-order-to-sap-flow/processors/3 @ orders-api:sap.xml:58 (Request to SAP)\nElement DSL           : <http:request method=\"POST\" config-ref=\"HTTP_Request_config\"/>\nError type            : HTTP:TIMEOUT\nFlowStack             : at post-order-to-sap-flow\n  (set debug level logging or '-Dmule.verbose.exceptions=true' for everything)\n********************************************************************************\n",
+      "priority": "ERROR"
+    }
+  },
+  {
+    "deploymentId": "dep-orders-api-0042",
+    "instanceId": "i-orders-api-0",
+    "recordId": "orders-api-00008",
+    "line": 8,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.processor.LoggerMessageProcessor",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796269200000,
+      "message": "SAP call for order 88415 succeeded in 812 ms",
+      "priority": "INFO"
+    }
+  },
+  {
+    "deploymentId": "dep-orders-api-0042",
+    "instanceId": "i-orders-api-0",
+    "recordId": "orders-api-00009",
+    "line": 9,
+    "event": {
+      "loggerName": "org.mule.runtime.core.internal.exception.OnErrorPropagateHandler",
+      "threadName": "[MuleRuntime].uber.04",
+      "timestamp": 1796115600000,
+      "message": "\n********************************************************************************\nMessage               : Invalid request body: required key [customerId] not found\nElement               : orders-api-main/processors/0 @ orders-api:orders-api.xml:20\nElement DSL           : <http:request method=\"POST\" config-ref=\"HTTP_Request_config\"/>\nError type            : APIKIT:BAD_REQUEST\nFlowStack             : at orders-api-main\n  (set debug level logging or '-Dmule.verbose.exceptions=true' for everything)\n********************************************************************************\n",
+      "priority": "ERROR"
+    }
+  }
+]
