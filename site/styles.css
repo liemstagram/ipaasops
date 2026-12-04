@@ -7,7 +7,7 @@
 /* Dark is the default. The head script sets data-theme before first paint; the header button flips it. */
 :root[data-theme="dark"]{--accent:#F472B6;--ground:#14181F;--ink:#E9EAE4;--paper:#1C222C;--muted:#A3A9B4;--on-accent:#14181F;--deep:#0C0F14;--shadow:#000;--bar-bg:#0C0F14;--bar-line:#2E3440;--tint:12%;color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}@media (max-width:640px){html{scroll-padding-top:76px}}
 body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
 h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-0.015em;text-wrap:balance}
 p{margin:0}a{color:inherit}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
@@ -44,7 +44,7 @@ code,pre{font-family:var(--mono)}
 @media (max-width:720px){.ecobar .eco-parent{margin-right:10px;padding-right:10px}}
 
 /* Header */
-.site-header{border-bottom:var(--line)}
+.site-header{border-bottom:var(--line);position:sticky;top:0;z-index:50;background:var(--ground)}@media print{.site-header{position:static}}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
 .wordmark{font-family:var(--mono);font-weight:600;font-size:19px;letter-spacing:-0.02em;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
 .wordmark .wm-text span{color:var(--accent)}.logo-mark{width:32px;height:32px;flex:none}
