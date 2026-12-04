@@ -175,3 +175,18 @@ tr.us{background:var(--accent-tint)}
 @media (max-width:760px){.steps,.terms{grid-template-columns:minmax(0,1fr)}.steps li+li,.terms div+div{border-left:0;border-top:var(--line)}.cards{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:560px){body{font-size:16px}.cta-row .btn{flex:1 1 100%}.term-body{font-size:12.5px;padding:14px 12px}.board,.term,.team{box-shadow:5px 5px 0 var(--shadow);margin-right:5px}.term,.team{box-shadow:5px 5px 0 var(--accent)}.team .btn{flex:1 1 100%}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.ticker-track{animation:none}.ticker-track a[data-copy]{display:none}.live i,.road .num i{animation:none}}
+
+/* Pro waitlist */
+.wait{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;background:var(--paper);border:var(--line);border-radius:var(--radius);box-shadow:8px 8px 0 var(--shadow);margin:0 8px 8px 0;padding:clamp(18px,3vw,28px)}
+.wait[hidden],.wait-done[hidden],.wait-msg[hidden]{display:none}
+.wait .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fld{display:grid;gap:6px;grid-column:span 2;min-width:0}
+.fld span{font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.fld input,.fld select{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--ground);border:var(--line);border-radius:var(--radius);padding:0 12px;height:48px}
+.fld:nth-of-type(4),.fld:nth-of-type(5){grid-column:span 3}
+.wait-go{grid-column:1/-1;display:flex}
+.wait-go .btn{font:inherit;font-family:var(--mono);font-size:15px;font-weight:500}
+.wait-go .btn:disabled{opacity:.6;cursor:default;transform:none}
+.wait-msg{grid-column:1/-1;color:var(--accent);font-size:15.5px}
+.wait-done{background:var(--paper);border:var(--line);border-radius:var(--radius);box-shadow:8px 8px 0 var(--accent);margin:0 8px 8px 0;padding:clamp(18px,3vw,28px);font-size:18px;font-weight:600}
+@media (max-width:760px){.fld,.fld:nth-of-type(4),.fld:nth-of-type(5){grid-column:1/-1}.wait,.wait-done{box-shadow:5px 5px 0 var(--shadow);margin-right:5px}.wait-go .btn{flex:1 1 100%}}
