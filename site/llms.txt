@@ -32,6 +32,23 @@ No Anypoint account? Set IPAASOPS_DEMO=1 to try it with sample data.
 
 It uses a read-only Anypoint connected app (client credentials). It runs locally. Your credentials and logs stay on your machine.
 
+## Questions
+
+### Is there an MCP server for MuleSoft?
+Yes. iPaaS Ops is a free, open-source MCP server for MuleSoft Anypoint Platform. Ask Claude what broke and it checks every app in every environment, reads the logs and names the likely cause and the fix.
+
+### Is iPaaS Ops read-only and safe?
+Yes. It has five read-only tools and no deploy, restart or edit tools, on purpose. It uses a read-only Anypoint connected app, runs on your own machine, and your credentials and logs stay there.
+
+### Which MCP clients does it work with?
+Claude Code, Claude Desktop, Cursor and other MCP clients. No Anypoint account yet? Set IPAASOPS_DEMO=1 to try it with sample data.
+
+### Is it free?
+Yes. iPaaS Ops is MIT licensed and free to use. The source code is on GitHub.
+
+### Who built iPaaS Ops?
+Liem Nguyen, a Senior MuleSoft and Workato Integration Architect. If you want your MuleSoft run and made agent-ready for you, that is iPaaS Team.
+
 ## Need it run for you?
 
 [iPaaS Team](https://ipaasteam.com/) gets your MuleSoft APIs agent-ready in 90 days for one flat monthly fee.

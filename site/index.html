@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>iPaaS Ops | Ask Claude what broke in MuleSoft</title>
+<title>iPaaS Ops | MuleSoft MCP server: ask Claude what broke</title>
 <meta name="description" content="iPaaS Ops is an open-source, read-only MCP server that lets Claude answer what broke in MuleSoft and why. Free, MIT licensed, installs in three lines.">
 <link rel="canonical" href="https://ipaasops.com/">
 <meta name="theme-color" content="#14181F" id="theme-color">
@@ -24,7 +24,7 @@
 <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
 <script>try{var t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t==="light"?"light":"dark";</script>
 <link rel="preload" href="/fonts/ibm-plex-sans-latin-868a235a.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=9">
+<link rel="stylesheet" href="/styles.css?v=10">
 <script defer data-website-id="dfid_7oVsO6H8ASW0O5ZziFlKi" data-domain="ipaasops.com" src="https://datafa.st/js/script.js"></script>
 <script type="application/ld+json">
 {
@@ -43,6 +43,54 @@
   "sameAs": ["https://github.com/liemstagram/ipaasops", "https://www.linkedin.com/company/ipaasops"],
   "author": { "@type": "Person", "name": "Liem Nguyen", "jobTitle": "Senior MuleSoft and Workato Integration Architect", "url": "https://www.linkedin.com/in/liemstagram" },
   "publisher": { "@type": "Organization", "name": "iPaaS Group", "url": "https://ipaasgroup.com/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is there an MCP server for MuleSoft?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. iPaaS Ops is a free, open-source MCP server for MuleSoft Anypoint Platform. Ask Claude what broke and it checks every app in every environment, reads the logs and names the likely cause and the fix."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is iPaaS Ops read-only and safe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It has five read-only tools and no deploy, restart or edit tools, on purpose. It uses a read-only Anypoint connected app, runs on your own machine, and your credentials and logs stay there."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which MCP clients does it work with?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Claude Code, Claude Desktop, Cursor and other MCP clients. No Anypoint account yet? Set IPAASOPS_DEMO=1 to try it with sample data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. iPaaS Ops is MIT licensed and free to use. The source code is on GitHub."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who built iPaaS Ops?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Liem Nguyen, a Senior MuleSoft and Workato Integration Architect. If you want your MuleSoft run and made agent-ready for you, that is iPaaS Team."
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -258,6 +306,20 @@
         <li><span class="num">Next</span><h3>Workato</h3><p>Failed jobs and recipe errors.</p></li>
         <li><span class="num">Next</span><h3>Boomi</h3><p>Failed executions.</p></li>
       </ol>
+    </section>
+
+    <section class="block" id="faq" aria-labelledby="faq-h">
+      <div class="block-head">
+        <p class="label">Questions</p>
+        <h2 id="faq-h">MuleSoft MCP server: quick answers</h2>
+      </div>
+      <div class="faq">
+        <details class="faq-q"><summary>Is there an MCP server for MuleSoft?</summary><p>Yes. iPaaS Ops is a free, open-source MCP server for MuleSoft Anypoint Platform. Ask Claude what broke and it checks every app in every environment, reads the logs and names the likely cause and the fix.</p></details>
+        <details class="faq-q"><summary>Is iPaaS Ops read-only and safe?</summary><p>Yes. It has five read-only tools and no deploy, restart or edit tools, on purpose. It uses a read-only Anypoint connected app, runs on your own machine, and your credentials and logs stay there.</p></details>
+        <details class="faq-q"><summary>Which MCP clients does it work with?</summary><p>Claude Code, Claude Desktop, Cursor and other MCP clients. No Anypoint account yet? Set IPAASOPS_DEMO=1 to try it with sample data.</p></details>
+        <details class="faq-q"><summary>Is it free?</summary><p>Yes. iPaaS Ops is MIT licensed and free to use. The source code is on <a href="https://github.com/liemstagram/ipaasops">GitHub</a>.</p></details>
+        <details class="faq-q"><summary>Who built iPaaS Ops?</summary><p>Liem Nguyen, a Senior MuleSoft and Workato Integration Architect. If you want your MuleSoft run and made agent-ready for you, that is <a href="https://ipaasteam.com/?ref=ipaasops-faq">iPaaS Team</a>.</p></details>
+      </div>
     </section>
 
     <section class="block" id="waitlist" aria-labelledby="wait-h">
